@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note for js</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body>
+    <div class="bg-purple-500 text-white flex justify-between py-2">
+        <h1 class="text-3xl font-bold">Noty</h1>
+        <button id="button" class="bg-white text-2xl text-black px-2 border-2 rounded-full hover:border-white hover:bg-purple-500 ">Create note</button>
+    </div>
+
+
+
+
+    <div id="model" class="absolute right-[500px] top-[90px] bg-red-500 w-[450px] h-[280px] rounded hidden">
+        <div class="p-10">
+            <form>
+                <input id="Title" type="text" placeholder="Enter title">
+                <br>
+                <br>
+                <input id="description" type="text" placeholder="Enter description">
+                <br>
+                <br>
+            </form>
+            <div class="flex justify-between mt-9">
+                <button id="closeBtn" class="bg-blue-300 rounded-full px-3 text-white">Close</button>
+                <button id="Btnsave"  class="bg-purple-300 rounded-full px-3 text-white">save</button>
+            </div>
+        </div>
+        
+    </div>
+
+
+    <div id="noteprant" class="grid grid-cols-[300px_300px_300px_300px] flex justify-center gap-10 mt-10">
+
+        
+    </div>
+
+
+
+
+    <script src="main.js">
+
+    </script>
+</body>
+</html>
